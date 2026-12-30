@@ -44,10 +44,11 @@ It exists because four separate things need a real HTTPS page on the app's own d
   by taste, so the five `noindex` pages (`404.html`, the two invite pages, the two `confirmed/`
   pages) stay out. `lastmod` is read out of git, never typed:
   ```bash
-  for f in $(python3 -c "import re;print(' '.join(re.findall(r'<loc>https://cohiro.app/(.*?)</loc>',open('sitemap.xml').read())))"); do
-    printf '%-24s %s\n' "/$f" "$(git log -1 --format=%cs -- "${f}index.html")"
-  done
+  python3 -c "import re;[print('/'+f) for f in re.findall(r'<loc>https://cohiro.app/(.*?)</loc>',open('sitemap.xml').read())]" |
+    while read -r p; do printf '%-24s %s\n' "$p" "$(git log -1 --format=%cs -- "${p#/}index.html")"; done
   ```
+  (Until 2026-12-30 this was a `for f in $(...)` loop, which never printed the home page: its path is empty, and
+  an empty word vanishes in the shell's word splitting.)
   And check it parses before pushing, because a malformed sitemap is silent - Search Console
   rejects it and nothing on the site looks wrong:
   ```bash
