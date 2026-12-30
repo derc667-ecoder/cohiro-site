@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CoHiro: gemeinsame Einkaufsliste und Vorrat für den Haushalt</title>
-<meta name="description" content="Eine Einkaufsliste, die der ganze Haushalt gemeinsam pflegt, und ein Vorrat, der zeigt, was wirklich da ist. CoHiro merkt sich das Ganze, damit nie alles an einer Person hängen bleibt.">
+<title>CoHiro: Ausgaben teilen, Einkaufsliste &amp; Vorrat</title>
+<meta name="description" content="Teile Ausgaben, führe gemeinsame Einkaufslisten und verwalte deinen Vorrat. Für Haushalte, Gruppen und Reisen. Über 150 Währungen. Kostenlos und werbefrei.">
 <link rel="canonical" href="https://cohiro.app/de/">
 
 <!-- THE TWO LANGUAGE VERSIONS OF THIS PAGE, EACH NAMING THE WHOLE SET INCLUDING ITSELF. A
@@ -48,13 +48,14 @@
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cohiro.app/de/">
-<meta property="og:title" content="CoHiro: gemeinsame Einkaufsliste und Vorrat für den Haushalt">
-<meta property="og:description" content="Eine gemeinsame Einkaufsliste und ein gemeinsamer Vorrat für alle, die einen Haushalt teilen. Ohne Werbung, ohne Tracking, gespeichert in Deutschland.">
-<!-- og.png IS AN ENGLISH GRAPHIC and there is no German one: it reads "Your home, on the same
-     page." over the English lede. Every German page shares it, which is why none of them declares
-     og:image:alt - an alt in German would describe words the picture does not contain. Recorded,
-     not fixed: a German card needs a new image, not a new tag. -->
-<meta property="og:image" content="https://cohiro.app/og.png">
+<meta property="og:title" content="CoHiro: Ausgaben teilen, Einkaufsliste &amp; Vorrat">
+<meta property="og:description" content="Teile Ausgaben, führe gemeinsame Einkaufslisten und verwalte deinen Vorrat. Für Haushalte, Gruppen und Reisen. Über 150 Währungen. Kostenlos und werbefrei.">
+<!-- og-de.png IS THIS PAGE'S OWN GERMAN CARD (1.2.0, 2026-12-30), rendered from og-src/og-de.html:
+     „Alles, was ihr teilt, auf einen Blick.“ over „Ausgaben, Einkaufsliste & Vorrat“, so its alt is
+     German. The other German pages still share og.png, the English card, which is why they declare
+     no og:image:alt: an alt in German would describe words that picture does not contain. -->
+<meta property="og:image" content="https://cohiro.app/og-de.png">
+<meta property="og:image:alt" content="CoHiro. Alles, was ihr teilt, auf einen Blick. Ausgaben, Einkaufsliste und Vorrat.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="CoHiro">
@@ -77,7 +78,7 @@
   "name": "CoHiro",
   "applicationCategory": "LifestyleApplication",
   "operatingSystem": "iOS, Android",
-  "description": "Eine gemeinsame Einkaufsliste und ein gemeinsamer Vorrat für alle, die einen Haushalt teilen.",
+  "description": "Gemeinsame Ausgaben, eine gemeinsame Einkaufsliste und ein Vorrat, für Haushalte und Gruppen.",
   "url": "https://cohiro.app/de/",
   "inLanguage": "de",
   "publisher": {
@@ -100,13 +101,13 @@
   </nav>
 </header>
 <main id="main">
-  <h1>Zu Hause wissen alle, was fehlt</h1>
-  <p class="lede">Eine Einkaufsliste, die der ganze Haushalt gemeinsam pflegt, und ein Vorrat, der
-  zeigt, was wirklich da ist. CoHiro merkt sich das Ganze, damit nie alles an einer Person hängen
-  bleibt. Barcode scannen und ab auf die Liste.</p>
+  <h1>Alles, was ihr teilt, auf einen Blick</h1>
+  <p class="lede">Ausgaben teilen, gemeinsame Einkaufslisten führen und den Vorrat im Blick
+  behalten. Ob im Alltag oder auf Reisen mit Freunden, mit CoHiro sind alle auf demselben Stand.
+  Weniger dran denken, weniger hinterherlaufen, mehr Zeit füreinander.</p>
 
   <div class="card card-with-pip">
-    <p class="card-title" style="margin:0"><strong><span class="wordmark-co">Co</span>Hiro.</strong> Einkaufsliste &amp; Vorrat.</p>
+    <p class="card-title" style="margin:0"><strong><span class="wordmark-co">Co</span>Hiro.</strong> Ausgaben teilen.</p>
     <p class="store-badges">
       <a href="https://apps.apple.com/de/app/id6798588149" target="_blank" rel="noopener"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" height="54"></a>
       <a href="https://play.google.com/store/apps/details?id=com.niugio.listr&hl=de" target="_blank" rel="noopener"><img src="/assets/badges/google-play-de.png" alt="Jetzt bei Google Play" height="73"></a>
@@ -128,37 +129,66 @@
 
   <h2>Was CoHiro kann</h2>
 
-  <h3>Eine Liste auf allen Handys</h3>
+  <h3>Kosten teilen und sehen, wer wem was schuldet</h3>
+  <p>Trag ein, was du bezahlt hast und für wen. CoHiro berechnet die Salden für alle. Teile
+  Ausgaben zu gleichen Teilen, nach Anteilen oder nach Beträgen, ob zu Hause, auf Reisen oder mit
+  Freunden.
+  Unter „Ausgleichen“ siehst du, wie ihr mit möglichst wenigen Zahlungen alle Salden ausgleicht.
+  CoHiro hält Zahlungen nur fest. Es wird kein Geld überwiesen.</p>
+
+  <h3>Ausgaben teilen, auch in anderen Währungen</h3>
+  <p>Trag Ausgaben in über 150 Währungen ein, und CoHiro rechnet sie in die Währung deiner Gruppe
+  um. Bei Bedarf gibst du den tatsächlich abgebuchten Betrag ein. Füge Freunde mit ihrem Namen
+  hinzu, auch wenn sie CoHiro noch nicht haben, und lade sie später ein.</p>
+
+  <h3>Abrechnung als PDF teilen</h3>
+  <p>Teile mit deiner Gruppe eine Übersicht darüber, wer wem was schuldet, oder die vollständige
+  Abrechnung mit allen Ausgaben und Zahlungen, nach Kategorie ausgewertet.</p>
+
+  <h3>Eine Einkaufsliste, live auf allen Handys</h3>
   <p>Trag etwas ein und es steht sofort auf allen Handys. Wenn jemand einkauft, sehen die anderen
-  live, was passiert. So kauft niemand die Milch zweimal, und niemand muss ein Foto von einem
-  Zettel schicken.</p>
+  live, was passiert. So landet die Milch nicht versehentlich zweimal im Einkaufskorb, und niemand
+  muss ein Foto von einem Zettel schicken.</p>
 
   <h3>Scannen statt tippen</h3>
-  <p>Halte die Kamera an einen Barcode und das Produkt landet mit Namen auf deiner Einkaufsliste
-  oder in deinem Vorrat. Kein Tippen, kein Suchen in Menüs. Kennen wir einen Barcode noch nicht,
-  benennst du ihn einmal und machst weiter.</p>
+  <p>Richte deine Kamera auf einen Barcode. CoHiro schlägt den Produktnamen und das passende Regal
+  vor. Bestätige mit einem Fingertipp, und das Produkt landet auf deiner Einkaufsliste oder in
+  deinem Vorrat. Kennt CoHiro einen Barcode noch nicht, gibst du den Produktnamen einmal ein. Beim
+  nächsten Mal erkennt CoHiro ihn wieder.</p>
 
-  <h3>Ein Vorrat, der sich meldet</h3>
+  <h3>Ein Vorrat, der deine Einkaufsliste schreibt</h3>
   <p>Behalte im Blick, was da ist: vorrätig, knapp oder leer. Was knapp oder leer wird, landet von
   selbst auf der Einkaufsliste, ohne dass jemand daran denken muss. Genau das macht die Liste
   verlässlich.</p>
 
   <h3>Einkaufen ohne Hin und Her</h3>
   <p>Sag Bescheid, dass du einkaufen gehst, und alle können rechtzeitig eintragen, was sie
-  brauchen. Oder frag, ob jemand gehen kann, und jemand meldet sich. Ist der Einkauf eingeräumt,
-  füllt sich der Vorrat von selbst wieder auf.</p>
+  brauchen. Oder frag die anderen, ob jemand den Einkauf übernehmen kann. Ist der Einkauf
+  eingeräumt, wird dein Vorrat automatisch aktualisiert.</p>
 
-  <h3>Gemacht für einen Haushalt, nicht für eine Person</h3>
-  <p>Lade Menschen in deinen Haushalt ein, egal wo sie wohnen. Alle können eintragen, einkaufen
-  und weitere Mitglieder einladen. Du kannst zu mehreren Haushalten gehören,
-  denn genau so sehen eine WG und eine Familie in Wirklichkeit aus.</p>
+  <h3>Für jeden Haushalt und jede Gruppe</h3>
+  <p>Lade Menschen in deinen Haushalt oder deine Gruppe ein, egal wo sie wohnen. Leg für eine Reise,
+  ein Event oder einen Verein eine eigene Gruppe mit eigenen Ausgaben und Salden an. Du kannst
+  mehreren Haushalten und Gruppen angehören. Alle Mitglieder können Artikel und Ausgaben eintragen,
+  einkaufen und andere einladen.</p>
+
+  <div class="card">
+    <h2 style="margin-top:0">Eine App für alles, was ihr teilt</h2>
+    <p>Kosten mit Freunden teilen, gemeinsam die Einkaufsliste führen und den Vorrat im Blick
+    behalten.</p>
+    <p><strong>Kostenlos. Ohne Werbung. Ohne Tracking.</strong></p>
+    <p class="store-badges">
+      <a href="https://apps.apple.com/de/app/id6798588149" target="_blank" rel="noopener"><img src="/assets/badges/app-store-de.svg" alt="Laden im App Store" height="54"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.niugio.listr&hl=de" target="_blank" rel="noopener"><img src="/assets/badges/google-play-de.png" alt="Jetzt bei Google Play" height="73"></a>
+    </p>
+  </div>
 
   <h2>Wo deine Daten liegen</h2>
-  <p>In Frankfurt am Main. CoHiro hat keine Werbung und kein
-  Tracking, und diese Website stellt keine einzige Anfrage an Dritte. Dein Konto kannst du selbst
-  in der App löschen, und dann ist es wirklich gelöscht. Die
-  <a href="/de/privacy/">Datenschutzerklärung</a> sagt in klarer Sprache, was gespeichert wird und
-  warum.</p>
+  <p>Deine Kontodaten und eure gemeinsamen Daten werden in Frankfurt am Main gespeichert. CoHiro ist
+  werbefrei, verzichtet auf Tracking und diese Website stellt keine Anfragen an Dritte. Dein Konto
+  kannst du direkt in der App löschen. Unsere <a href="/de/privacy/">Datenschutzerklärung</a>
+  erklärt, welche Daten wir speichern, warum wir sie speichern und welche Einträge erhalten bleiben,
+  wenn du einen Haushalt oder eine Gruppe verlässt oder dein Konto löschst.</p>
 
   <h2>Seiten</h2>
   <ul>
